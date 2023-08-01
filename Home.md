@@ -35,7 +35,7 @@ Features:
  - Package BGA-159, 9mm x 9mm x 1.38mm, 0.65mm Pitch.
  - Embedded Linux is supported by default.
 
-![x1600_block](https://github.com/dukelec/cdbus/assets/4454365/9d49da14-a394-425b-adaf-4373a9c5c06d)
+![x1600_block](https://github.com/dukelec/cdbus/assets/4454365/df3a3d3c-71b6-43f8-8df2-5abe87feb90d)
 
 ![x1600](https://github.com/dukelec/cdbus/assets/4454365/494730f6-742b-4900-b24a-956f40cca855)
 
