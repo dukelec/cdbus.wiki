@@ -2,10 +2,11 @@
 
 ## CDCTL01A
 
-The CDCTL01A is a SPI-to-UART controller based on the CDBUS IP core, with the UART port fixed to use the CDBUS protocol.
+CDCTL01A is an SPI interface UART controller, with the UART port hardcoded to use the CDBUS protocol.  
+(Or simply an SPI interface CDBUS controller.)
 
 Features:
- - 50Mbps maximum UART baudrate.
+ - 50Mbps maximum UART baud rate.
  - 50MHz maximum SPI clock.
  - Small package: QFN16 3x3mm.
  - 3.3V (±10%) single power supply.
