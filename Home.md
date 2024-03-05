@@ -18,7 +18,7 @@ Features:
 Reference Schematic:  
 <img alt="cdctl01a_sch" src="https://github.com/dukelec/cdbus/assets/4454365/33b63903-3f18-42ce-bec1-1169acf6115e" width="440px">
 
-<img alt="bridge_asic" src="https://github.com/dukelec/cdbus/assets/4454365/28ecb319-6a4c-45ab-8110-24ef81ac80bb" width="600px">
+<img alt="bridge_asic" src="https://github.com/dukelec/cdbus/assets/4454365/0f5138a6-8eec-4a04-ae3f-c3db42479509" width="600px">
 
 Datasheet: https://dukelec.com/en/download.html
 
