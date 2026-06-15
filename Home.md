@@ -10,9 +10,9 @@ Features:
  - 50MHz maximum SPI clock.
  - Small package: QFN16 3x3mm.
  - 3.3V (±10%) single power supply.
- - Operating teperature range: -40 ~ 125 °C.
+ - Operating temperature range: -40 ~ 125 °C.
  - Crystal oscillator or external clock input.
- - 4-wire or 3-wire SPI (SDO and SDI connect together).
+ - 4-wire or 3-wire SPI (SDO and SDI tied together).
  - 5V tolerant RI input.
 
 Reference Schematic:  
