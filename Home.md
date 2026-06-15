@@ -16,7 +16,7 @@ Features:
  - 5V tolerant RI input.
 
 Reference Schematic:  
-<img alt="cdctl01a_sch" src="https://github.com/dukelec/cdbus/assets/4454365/33b63903-3f18-42ce-bec1-1169acf6115e" width="440px">
+<img width="581" alt="cdctl01a_sch" src="https://github.com/user-attachments/assets/674e8715-88b2-42c2-baad-9041863d8585" />
 
 <img alt="bridge_asic" src="https://github.com/dukelec/cdbus/assets/4454365/0f5138a6-8eec-4a04-ae3f-c3db42479509" width="600px">
 
